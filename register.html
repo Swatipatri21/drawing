@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Register - DAMS</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="auth-container">
+    <h2>Register</h2>
+    <input type="email" id="regEmail" placeholder="Email" required />
+    <input type="password" id="regPassword" placeholder="Password" required />
+    <button onclick="register()">Register</button>
+    <p>Already registered? <a href="login.html">Login here</a></p>
+  </div>
+
+  <!-- Firebase SDKs -->
+<script src="https://www.gstatic.com/firebasejs/10.3.1/firebase-app.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.3.1/firebase-auth.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.3.1/firebase-firestore.js"></script>
+
+<!-- Firebase Config (from your console) -->
+<script>
+  const firebaseConfig = {
+  apiKey: "AIzaSyAx2xOZVIp-JI3oVXFlKztAGxH1N7orXwo",
+  authDomain: "dams-b52f1.firebaseapp.com",
+  projectId: "dams-b52f1",
+  storageBucket: "dams-b52f1.firebasestorage.app",
+  messagingSenderId: "768211731064",
+  appId: "1:768211731064:web:3d91299a050b91dec8238d"
+};
+
+
+  firebase.initializeApp(firebaseConfig);
+  const auth = firebase.auth();
+  const db = firebase.firestore();
+</script>
+
+<script src="auth.js"></script> <!-- This will handle login/signup -->
+<script src="/backend/firebase-config.js"></script>
+
+</body>
+</html>
